@@ -1,0 +1,17 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# .NET CLI home & local artifacts
+.dotnet/
+.local/
+Library/
+
+# IDE / Editor
+.vs/
+.idea/
+*.user
+*.suo
+
+# macOS
+.DS_Store
